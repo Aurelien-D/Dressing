@@ -1,0 +1,8 @@
+{
+  "description": "A virtual wardrobe app where the user photographs his clothes, they are classified automatically, and a style coach suggests outfits based on the weather.",
+  "entry": "client/dist/index.html",
+  "name": "Dressing virtuel",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "dressing-virtuel"
+}
